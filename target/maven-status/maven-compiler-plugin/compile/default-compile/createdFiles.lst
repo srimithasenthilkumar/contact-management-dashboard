@@ -1,0 +1,4 @@
+com\maincrafts\contactmanager\ContactManagerApplication.class
+com\maincrafts\contactmanager\controller\ContactController.class
+com\maincrafts\contactmanager\repository\ContactRepository.class
+com\maincrafts\contactmanager\model\Contact.class

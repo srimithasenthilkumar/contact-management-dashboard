@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | MainCrafts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/">MainCrafts <span>Contact Portal</span></a>
+    <nav><a href="/">Contact Form</a><a class="active" href="/dashboard.html">Admin Dashboard</a></nav>
+</header>
+
+<main class="dashboard">
+    <div class="dashboard-heading">
+        <div><p class="eyebrow">ADMINISTRATION</p><h1>Contact dashboard</h1><p class="muted">View and manage messages submitted through the contact form.</p></div>
+        <button class="secondary-btn" id="refreshBtn" type="button">↻ Refresh</button>
+    </div>
+
+    <section class="stats">
+        <div class="stat-card"><span>Total submissions</span><strong id="totalCount">0</strong></div>
+        <div class="stat-card"><span>Data source</span><strong class="source-label">MySQL</strong></div>
+        <div class="stat-card"><span>API endpoint</span><strong class="source-label">GET /contacts</strong></div>
+    </section>
+
+    <section class="table-card">
+        <div class="table-heading"><h2>Submitted contacts</h2><span id="loadStatus" class="muted small">Loading contacts...</span></div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Subject</th><th>Message</th><th>Submitted at</th><th>Action</th></tr></thead>
+                <tbody id="contactsBody"><tr><td colspan="7" class="empty">Loading...</td></tr></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+<footer>Java Full Stack Internship · Task 3 · Contact Management System</footer>
+<script src="dashboard.js"></script>
+</body>
+</html>

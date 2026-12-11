@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MainCrafts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="/">MainCrafts <span>Contact Portal</span></a>
+    <nav><a class="active" href="/">Contact Form</a><a href="/dashboard.html">Admin Dashboard</a></nav>
+</header>
+
+<main class="hero">
+    <section class="intro">
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h1>Let's start a<br><span>conversation.</span></h1>
+        <p class="muted">Have a question or an idea? Send us a message using the form. Your submission will be saved securely in the contact database.</p>
+        <div class="info-card"><strong>What happens next?</strong><p>Your details are stored and can be viewed by the administrator on the dashboard.</p></div>
+    </section>
+
+    <section class="form-card">
+        <h2>Send us a message</h2>
+        <p class="muted small">All fields are required.</p>
+        <form id="contactForm">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" maxlength="100" placeholder="Enter your name" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" maxlength="150" placeholder="you@example.com" required>
+
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" maxlength="150" placeholder="How can we help?" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="2000" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" id="submitBtn">Submit message <span>→</span></button>
+            <p id="formStatus" class="status" role="status"></p>
+        </form>
+    </section>
+</main>
+<footer>Java Full Stack Internship · Task 3 · Contact Management System</footer>
+<script src="app.js"></script>
+</body>
+</html>
